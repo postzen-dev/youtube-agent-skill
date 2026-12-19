@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "postzen-youtube",
+  "description": "The YouTube agent skill pack for Claude, with video uploads, scheduling and analytics through PostZen",
+  "owner": {
+    "name": "PostZen",
+    "url": "https://www.postzen.dev"
+  },
+  "plugins": [
+    {
+      "name": "postzen-youtube",
+      "description": "Twelve Claude skills that run a YouTube channel: a scored hook panel, a title and thumbnail linter, an edit decision list, a retention reader, a virality engine, and video uploads, scheduling and analytics through the PostZen MCP server. Nothing is uploaded until you say yes.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/postzen-dev/youtube-agent-skill"
+    }
+  ]
+}

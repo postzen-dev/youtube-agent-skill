@@ -1,0 +1,48 @@
+{
+  "name": "postzen-youtube",
+  "version": "1.1.0",
+  "description": "Twelve Claude skills that run a YouTube channel and, through the PostZen MCP server, upload and schedule videos and Shorts with the title, description, tags, thumbnail and visibility set, and read your channel's analytics. Scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds the exact moments people leave, a Shorts cutter, chapters, search, comments, the weekly plan, a channel audit, a virality engine that ranks your niche by outlier multiple, and a publish skill that verifies the video actually went out. Nothing is uploaded until you say yes.",
+  "author": {
+    "name": "PostZen",
+    "url": "https://www.postzen.dev"
+  },
+  "homepage": "https://github.com/postzen-dev/youtube-agent-skill",
+  "repository": "https://github.com/postzen-dev/youtube-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "postzen",
+    "mcp",
+    "shorts",
+    "retention",
+    "thumbnails",
+    "titles",
+    "content",
+    "video",
+    "seo",
+    "publishing",
+    "analytics"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "YouTube Agent Skill",
+    "shortDescription": "12 skills to script, package, schedule and upload YouTube videos",
+    "longDescription": "Twelve Claude skills that run a YouTube channel and, through the PostZen MCP server, upload and schedule videos and Shorts with the title, description, tags, thumbnail and visibility set, and read your channel's analytics. Scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds the exact moments people leave, a Shorts cutter, chapters, search, comments, the weekly plan, a channel audit, a virality engine that ranks your niche by outlier multiple, and a publish skill that verifies the video actually went out. Nothing is uploaded until you say yes.",
+    "developerName": "PostZen",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.postzen.dev",
+    "privacyPolicyURL": "https://www.postzen.dev/privacy",
+    "termsOfServiceURL": "https://www.postzen.dev/terms",
+    "defaultPrompt": [
+      "Use the YouTube agent skill to write a video script from this idea and score the hook",
+      "Use the YouTube agent skill to schedule this video for Thursday at 4pm as public",
+      "Use the YouTube agent skill to audit my channel's last 30 videos"
+    ]
+  }
+}

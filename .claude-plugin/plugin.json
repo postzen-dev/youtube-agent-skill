@@ -1,0 +1,27 @@
+{
+  "name": "postzen-youtube",
+  "description": "Twelve Claude skills that run a YouTube channel and, through the PostZen MCP server, upload and schedule videos and Shorts with the title, description, tags, thumbnail and visibility set, and read your channel's analytics. Scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds the exact moments people leave, a Shorts cutter, chapters, search, comments, the weekly plan, a channel audit, a virality engine that ranks your niche by outlier multiple, and a publish skill that verifies the video actually went out. Nothing is uploaded until you say yes.",
+  "version": "1.1.0",
+  "author": {
+    "name": "PostZen",
+    "url": "https://www.postzen.dev"
+  },
+  "homepage": "https://github.com/postzen-dev/youtube-agent-skill",
+  "repository": "https://github.com/postzen-dev/youtube-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "postzen",
+    "mcp",
+    "shorts",
+    "retention",
+    "thumbnails",
+    "titles",
+    "content",
+    "video",
+    "seo",
+    "publishing",
+    "analytics"
+  ],
+  "privacyPolicyUrl": "https://www.postzen.dev/privacy"
+}
